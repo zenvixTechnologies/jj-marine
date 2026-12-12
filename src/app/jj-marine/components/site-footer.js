@@ -124,8 +124,8 @@ export default function SiteFooter() {
               </li>
               <li className="flex gap-3">
                 <PhoneIcon className="mt-0.5 h-5 w-5 text-marine-gold" />
-                <a href="tel:+919447988100" className="hover:text-marine-gold transition-colors">
-                  +91 9447988100
+                <a href="tel:+919947192482" className="hover:text-marine-gold transition-colors">
+                  +91 99471 92482
                 </a>
               </li>
               <li className="flex gap-3">
@@ -176,7 +176,7 @@ export default function SiteFooter() {
       </div>
 
       <a
-        href="https://wa.me/919447988100"
+        href="https://wa.me/919947192482"
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chat on WhatsApp"

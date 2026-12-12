@@ -49,8 +49,14 @@ export default function ContactMapSection() {
                 <div>
                   <h4 className="font-bold text-marine-primary text-base">Phone Support</h4>
                   <p className="text-sm leading-relaxed text-marine-text">
-                    <a href="tel:+919447988100" className="hover:text-marine-gold transition-colors">
-                      +91 9447988100
+                    Office:{" "}
+                    <a href="tel:+914772081100" className="hover:text-marine-gold transition-colors">
+                      0477 208 1100
+                    </a>
+                    <br />
+                    Mobile:{" "}
+                    <a href="tel:+919947192482" className="hover:text-marine-gold transition-colors">
+                      +91 99471 92482
                     </a>
                   </p>
                 </div>

@@ -142,8 +142,8 @@ export default function SiteFooter() {
             </li>
             <li className="flex gap-3">
               <PhoneIcon className="mt-0.5 h-5 w-5 text-[#d4af37]" />
-              <a href="tel:+919447988100" className="hover:text-[#d4af37] transition-colors">
-                +91 9447988100
+              <a href="tel:+919947192482" className="hover:text-[#d4af37] transition-colors">
+                +91 99471 92482
               </a>
             </li>
             <li className="flex gap-3">

@@ -5,6 +5,7 @@ import SiteHeader from "@/components/site-header";
 import ContactFormSection from "./components/ContactFormSection";
 import ContactMapSection from "./components/ContactMapSection";
 import IndustriesSection from "./components/IndustriesSection";
+import GlobalOfficesSection from "./components/GlobalOfficesSection";
 
 
 export const metadata = {
@@ -23,6 +24,7 @@ export default function Home() {
         <IndustriesSection />
         <ContactFormSection />
         <ContactMapSection />
+        <GlobalOfficesSection />
       </main>
       <SiteFooter />
     </div>

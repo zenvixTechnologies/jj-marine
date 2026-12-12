@@ -92,7 +92,7 @@ const jsonLd = {
       url: siteUrl,
       logo: `${siteUrl}/images/logo.png`,
       email: "info.hr@jjmarinelogistics.com",
-      telephone: "+91-9447988100",
+      telephone: "+91-9947192482",
       founder: {
         "@type": "Person",
         name: "Jobin Joseph",

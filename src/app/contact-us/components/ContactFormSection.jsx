@@ -24,7 +24,7 @@ export default function ContactFormSection() {
 ---------------------------------------`;
 
     const encodedText = encodeURIComponent(text);
-    const whatsappUrl = `https://wa.me/919447988100?text=${encodedText}`;
+    const whatsappUrl = `https://wa.me/919947192482?text=${encodedText}`;
     window.open(whatsappUrl, "_blank", "noopener,noreferrer");
   };
   return (

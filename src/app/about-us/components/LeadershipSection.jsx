@@ -8,8 +8,8 @@ const teamMembers = [
     name: "Jobin Joseph",
     role: "Founder & Managing Director",
     subRole: "Operation Head",
-    image: "/images/team/jobin_joseph_v2.png",
-    objectPosition: "50% 18%",
+    image: "/images/team/jobin_joseph_office.png",
+    objectPosition: "50% 30%",
     bio: "Driving the strategic vision, global partnerships, and overall operations of JJ Marine Logistics & HR Solutions Pvt. Ltd.",
     isFounder: true,
   },
@@ -30,6 +30,14 @@ const teamMembers = [
     bio: "Overseeing multi-modal freight management, customs clearance, and global cargo routing.",
   },
   {
+    name: "Nishanth M",
+    role: "Marine Manager",
+    subRole: "Marine Operations & Crew Coordination",
+    image: "/images/team/nishanth_m_v3.png",
+    objectPosition: "50% 50%",
+    bio: "Managing day-to-day marine operations, vessel coordination, and seafarer deployment across client fleets.",
+  },
+  {
     name: "Dr. Juby Jobin",
     role: "HR and Accounts Head",
     subRole: "Talent & Financial Governance",
@@ -37,22 +45,6 @@ const teamMembers = [
     bio: "Leading human capital recruitment, corporate administration, and financial compliance.",
     isAvatar: true,
     initials: "JJ",
-  },
-  {
-    name: "Dr. Ambily Thankachan (PhD)",
-    role: "Marine Weather Forecasting Manager",
-    subRole: "Meteorological & Route Intelligence",
-    image: "/images/team/weather_manager.png",
-    bio: "Specializing in oceanographic climate analysis, marine forecasting, and voyage route advisory.",
-    isAvatar: true,
-    initials: "AT",
-  },
-  {
-    name: "Albin Anto Devasia",
-    role: "IT and Digital Manager",
-    subRole: "Digital Transformation & AI",
-    image: "/images/team/albin_anto.png",
-    bio: "Architecting cloud infrastructure, digital recruitment platforms, and AI-driven automation.",
   },
 ];
 
